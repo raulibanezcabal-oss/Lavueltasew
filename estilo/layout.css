@@ -32,6 +32,12 @@ main > section:first-of-type > ul {
     order: 3;
 }
 
+/* Especificidad: 0,1,3 */
+main > section:first-of-type > article {
+    order: 2;
+    flex: 1 1 15em;
+}
+
 /* Especificidad: 0,0,2 */
 section:has(picture) {
     display: flex;
@@ -206,10 +212,9 @@ main > article > img {
     header nav {
         flex-direction: column;
     }
-   
+
     /*Especificidad: 003*/
     article h2 + img {
         width: 100%;
     }
-
 }
