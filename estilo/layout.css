@@ -1,0 +1,215 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos:                  */
+/*  Correo electrónico (uniovi):         */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+
+/* Especificidad: 0,1,2 */
+main > section:first-of-type {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+/* Especificidad: 0,1,3 */
+main > section:first-of-type > h3 {
+    flex: 0 0 100%;
+    order: 1;
+}
+
+/* Especificidad: 0,1,3 */
+main > section:first-of-type > picture {
+    order: 2;
+}
+
+/* Especificidad: 0,1,3 */
+main > section:first-of-type > ul {
+    order: 3;
+}
+
+/* Especificidad: 0,0,2 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 0,1,2 */
+main > section:nth-of-type(3) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/*Especificidad: 0,0,3*/
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/*Especificidad: 0,0,4*/
+section:has(article + article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/*Especificidad: 001*/
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "buscador"
+        "migas"
+        "contenido"
+        "pie";
+}
+
+/*Especificidad: 001*/
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/*Especificidad: 001*/
+search {
+    grid-area: buscador;
+    justify-self: end;
+    padding: 0.3em 0.5em;
+    margin: 0.5em 1em;
+    border: 2px solid var(--color-principal);
+}
+
+/*Especificidad: 002*/
+search + nav {
+    grid-area: migas;
+}
+
+/*Especificidad: 001*/
+main {
+    grid-area: contenido;
+}
+
+/*Especificidad: 001*/
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Especificidad: 002*/
+header nav a {
+    margin: 0 0.5em;
+}
+
+
+/* Especificidad: 0,0,3 */
+main > article > img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 1024px) {
+
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 001*/
+    header {
+        flex-direction: column;
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /*Especificidad: 002*/
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /*Especificidad: 003*/
+    header nav a {
+        flex: 1;
+        text-align: center;
+    }
+
+    /*Especificidad: 002*/
+    search + nav {
+    display: none;
+    }
+
+    /*Especificidad: 001*/
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 001*/
+    video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 001*/
+    audio {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+     /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /*Especificidad: 002*/
+    header nav {
+        flex-direction: column;
+    }
+   
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+    }
+
+}

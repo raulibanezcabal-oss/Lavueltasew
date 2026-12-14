@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Dos Hermanas a Sevilla</nombre>
+    <numero>17</numero>
+    <longitud unidad="km">185</longitud>
+    <fecha>2026-09-09</fecha>
+    <tiempo_ganador>04:07:15</tiempo_ganador>
+    <velocidad_media unidad="km/h">44.89</velocidad_media>
+    <desnivel unidad="m">1084</desnivel>
+    <salida>Dos Hermanas</salida>
+    <meta>Sevilla</meta>
+    <tipo_etapa>llana</tipo_etapa>
+    
+    <referencias>
+        <referencia>https://www.lavuelta.es/es/patrimonio/etapa-17/ciudad/dos-hermanas</referencia>
+        <referencia>https://www.lavuelta.es/es/patrimonio/etapa-17/ciudad/sevilla-1</referencia>
+        <referencia>https://www.doshermanas.es</referencia>
+        <referencia>https://www.sevilla.org</referencia>
+    </referencias>
+
+    <galeria_fotos>
+        <foto>salida.jpg</foto>
+        <foto>mitad.jpg</foto>
+        <foto>meta.jpg</foto>
+    </galeria_fotos>
+
+    <galeria_videos>
+        <video>resumen_etapa17.mp4</video>
+    </galeria_videos>
+
+    <galeria_sonidos>
+        <podcast>podcast_etapa17.mp3</podcast>
+    </galeria_sonidos>
+
+    <coordenadas_salida>
+        <longitud_coord unidad="grados">-5.9241278</longitud_coord>
+        <latitud_coord unidad="grados">37.2261917</latitud_coord>
+        <altitud_coord unidad="m">33</altitud_coord>
+    </coordenadas_salida>
+
+    <coordenadas_meta>
+        <longitud_coord unidad="grados">-6.000</longitud_coord>
+        <latitud_coord unidad="grados">37.381</latitud_coord>
+        <altitud_coord unidad="m">11</altitud_coord>
+    </coordenadas_meta>
+
+    <hitos>
+        <hito>
+            <nombre_hito>San José de la Rinconada</nombre_hito>
+            <tipo_hito>Sprint bonificado</tipo_hito>
+            <coordenadas_hito>
+                <longitud_coord unidad="grados">-5.94</longitud_coord>
+                <latitud_coord unidad="grados">37.48</latitud_coord>
+                <altitud_coord unidad="m">12</altitud_coord>
+            </coordenadas_hito>
+            <distancia_salida unidad="km">165.0</distancia_salida>
+        </hito>
+    </hitos>
+
+    <puntos_anonimos>
+        <punto_anonimo>
+            <nombre_punto>Los Palacios y Villafranca</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.924528</longitud_coord>
+                <latitud_coord unidad="grados">37.158406</latitud_coord>
+                <altitud_coord unidad="m">8</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">6.5</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>Utrera</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.781528</longitud_coord>
+                <latitud_coord unidad="grados">37.183334</latitud_coord>
+                <altitud_coord unidad="m">49</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">19.6</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>El Coronil</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.633</longitud_coord>
+                <latitud_coord unidad="grados">37.082</latitud_coord>
+                <altitud_coord unidad="m">117</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">40.6</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>Morón de la Frontera</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.451</longitud_coord>
+                <latitud_coord unidad="grados">37.122</latitud_coord>
+                <altitud_coord unidad="m">233</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">60.3</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>Alcalá de Guadaíra</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.849452</longitud_coord>
+                <latitud_coord unidad="grados">37.333789</latitud_coord>
+                <altitud_coord unidad="m">92</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">105.8</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>Carmona</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.637883</longitud_coord>
+                <latitud_coord unidad="grados">37.472587</latitud_coord>
+                <altitud_coord unidad="m">207</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">130.3</distancia_salida>
+        </punto_anonimo>
+        <punto_anonimo>
+            <nombre_punto>La Rinconada</nombre_punto>
+            <coordenadas_punto>
+                <longitud_coord unidad="grados">-5.979179</longitud_coord>
+                <latitud_coord unidad="grados">37.487968</latitud_coord>
+                <altitud_coord unidad="m">10</altitud_coord>
+            </coordenadas_punto>
+            <distancia_salida unidad="km">168.1</distancia_salida>
+        </punto_anonimo>
+    </puntos_anonimos>
+
+    <clasificacion_etapa>
+        <corredor>
+            <posicion>1</posicion>
+            <nombre_corredor>James Matthew Brennan</nombre_corredor>
+            <equipo_corredor>Team Visma | Lease a Bike</equipo_corredor>
+        </corredor>
+        <corredor>
+            <posicion>2</posicion>
+            <nombre_corredor>Jordi Meeus</nombre_corredor>
+            <equipo_corredor>Red Bull - Bora - Hansgrohe</equipo_corredor>
+            <diferencia_tiempo unidad="segundos">0</diferencia_tiempo>
+        </corredor>
+        <corredor>
+            <posicion>3</posicion>
+            <nombre_corredor>Magnus Cort Nielsen</nombre_corredor>
+            <equipo_corredor>Uno-X Mobility</equipo_corredor>
+            <diferencia_tiempo unidad="segundos">0</diferencia_tiempo>
+        </corredor>
+    </clasificacion_etapa>
+
+    <clasificacion_general>
+        <corredor_general>
+            <posicion>1</posicion>
+            <nombre_corredor>Enric Mas</nombre_corredor>
+            <equipo_corredor>Movistar Team</equipo_corredor>
+        </corredor_general>
+        <corredor_general>
+            <posicion>2</posicion>
+            <nombre_corredor>Felix Gall</nombre_corredor>
+            <equipo_corredor>Decathlon CMA CGM Team</equipo_corredor>
+            <diferencia_tiempo unidad="segundos">126</diferencia_tiempo>
+        </corredor_general>
+        <corredor_general>
+            <posicion>3</posicion>
+            <nombre_corredor>Primož Roglič</nombre_corredor>
+            <equipo_corredor>Red Bull - Bora - Hansgrohe</equipo_corredor>
+            <diferencia_tiempo unidad="segundos">130</diferencia_tiempo>
+        </corredor_general>
+    </clasificacion_general>
+
+    <clasificacion_equipos>
+        <equipo>
+            <posicion>1</posicion>
+            <nombre_equipo>Decathlon CMA CGM Team</nombre_equipo>
+        </equipo>
+        <equipo>
+            <posicion>2</posicion>
+            <nombre_equipo>XDS Astana Team</nombre_equipo>
+            <diferencia_tiempo unidad="segundos">3452</diferencia_tiempo>
+        </equipo>
+        <equipo>
+            <posicion>3</posicion>
+            <nombre_equipo>Bahrain Victorious</nombre_equipo>
+            <diferencia_tiempo unidad="segundos">4275</diferencia_tiempo>
+        </equipo>
+    </clasificacion_equipos>
+</etapa>

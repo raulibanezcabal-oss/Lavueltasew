@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Etapa 17: Dos Hermanas a Sevilla</name>
+    <Style id="rojo">
+      <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle>
+    </Style>
+    <Style id="verde">
+      <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle>
+    </Style>
+    <Style id="azul">
+      <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle>
+    </Style>
+    <Style id="amarillo">
+      <IconStyle><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle>
+    </Style>
+    <Style id="ruta">
+      <LineStyle><color>ff00a5ff</color><width>4</width></LineStyle>
+    </Style>
+    <Placemark>
+      <name>Salida: Dos Hermanas</name>
+      <description>km 0.0 - altitud 33 m</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point><coordinates>-5.9241278,37.2261917,33</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Los Palacios y Villafranca</name>
+      <description>km 6.5 - altitud 8 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.924528,37.158406,8</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Utrera</name>
+      <description>km 19.6 - altitud 49 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.781528,37.183334,49</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>El Coronil</name>
+      <description>km 40.6 - altitud 117 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.633,37.082,117</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Morón de la Frontera</name>
+      <description>km 60.3 - altitud 233 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.451,37.122,233</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcalá de Guadaíra</name>
+      <description>km 105.8 - altitud 92 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.849452,37.333789,92</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Carmona</name>
+      <description>km 130.3 - altitud 207 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.637883,37.472587,207</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Sprint bonificado: San José de la Rinconada</name>
+      <description>km 165.0 - altitud 12 m</description>
+      <styleUrl>#azul</styleUrl>
+      <Point><coordinates>-5.94,37.48,12</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>La Rinconada</name>
+      <description>km 168.1 - altitud 10 m</description>
+      <styleUrl>#amarillo</styleUrl>
+      <Point><coordinates>-5.979179,37.487968,10</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Sevilla</name>
+      <description>km 185.0 - altitud 11 m</description>
+      <styleUrl>#rojo</styleUrl>
+      <Point><coordinates>-6.000,37.381,11</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Recorrido de la etapa</name>
+      <styleUrl>#ruta</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>-5.9241278,37.2261917,33 -5.924528,37.158406,8 -5.781528,37.183334,49 -5.633,37.082,117 -5.451,37.122,233 -5.849452,37.333789,92 -5.637883,37.472587,207 -5.94,37.48,12 -5.979179,37.487968,10 -6.000,37.381,11</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

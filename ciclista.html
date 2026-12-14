@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Raúl Ibáñez Cabal" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon">
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información sobre los ciclistas participantes">Ciclista</a>
+            <a href="equipo.html" title="Información sobre los equipos de la competición">Equipo</a>
+            <a href="etapa.html" title="Información detallada de las etapas">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la carrera">Meteorología</a>
+            <a href="clasificaciones.html" title="Clasificaciones generales y por etapas">Clasificaciones</a>
+            <a href="juegos.html" title="Zona de juegos interactivos de LaVuelta2026">Juegos</a>
+            <a href="ayuda.html" title="Página de ayuda y soporte del sitio web">Ayuda</a>
+        </nav>
+    </header>
+    
+    <search aria-label="Buscador">
+        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Ir a la página principal">Inicio</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+    <h2>Kaden Groves</h2>
+    <section>
+        <h3>Datos personales</h3>
+        <ul>
+            <li>Nombre completo: Kaden Groves</li>
+            <li>Fecha de nacimiento: 23/12/1998</li>
+            <li>País de nacimiento: Australia</li>
+            <li>Equipo: ALPECIN-PREMIER TECH/bel</li>
+            <li>Dorsal: 101</li>
+        </ul>
+        <picture> 
+    <source media="(max-width: 768px)" srcset="multimedia/KadenGrovesMovil.png" width="131" height="200" />
+    
+    <source media="(max-width: 1024px)" srcset="multimedia/KadenGrovesTablet.png" width="197" height="300" />
+    
+    <img src="multimedia/KadenGroves.png" width="300" height="455" alt="Foto de Kaden Groves" />
+</picture>
+        
+    </section>
+    
+    <section>
+    <h3>Datos equipos</h3>
+    <ol>
+        <li>Alpecin - Premier Tech</li>
+        <li>Alpecin - Deceuninck</li>
+        <li>Team BikeExchange - Jayco</li>
+        <li>Team BikeExchange</li>
+        <li>Mitchelton-Scott</li>
+        <li>Mitchelton - BikeExchange</li>
+        <li>St. George Continental Cycling Team</li>
+        <li>Sunshine Coast Cycling Club</li>
+    </ol>
+</section>
+
+<section>
+    <h3>Multimedia</h3>
+        <p>Equipo <a href="https://www.lavuelta.es/es/equipo/APT/alpecin-premier-tech" title="Página oficial de Alpecin-Deceuninck en La Vuelta" target="_blank" rel="noopener noreferrer">Alpecin-Deceuninck</a> en la Vuelta Ciclista a España 2026.</p>
+
+        <video controls poster="multimedia/posteralpecin.png" width="300" height="208">
+            <source src="multimedia/videoalpecin.webm" type="video/webm" />
+            <source src="multimedia/videoalpecin.mp4" type="video/mp4" />
+            Su navegador no soporta el elemento de vídeo HTML5.
+        </video>
+
+        <audio controls>
+            <source src="multimedia/audioalpecin.mp3" type="audio/mpeg" />
+            <source src="multimedia/audioalpecin.wav" type="audio/wav" />
+            Su navegador no soporta el elemento de audio HTML5.
+        </audio>
+</section>
+
+<section>
+    <h3>Temporada 2025</h3>
+    <table>
+        <caption>Resultados de Kaden Groves en la temporada 2025</caption>
+        <thead>
+            <tr>
+                <th id="datos" scope="col">Datos</th>
+                <th id="resultados" scope="col">Resultados</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th id="etapas" scope="row">Etapas registradas  </th>
+                <td headers="etapas"> 19</td>
+            </tr>
+            <tr>
+                <th id="victorias" scope="row">Victorias    </th>
+                <td headers="victorias"> 2</td>
+            </tr>
+            <tr>
+                <th id="podios" scope="row">Podios  </th>
+                <td headers="podios resultados"> 7</td>
+            </tr>
+            <tr>
+                <th id="top5" scope="row">Top 5 </th>
+                <td headers="top5 resultados"> 10</td>
+            </tr>
+            <tr>
+                <th id="top10" scope="row">Top 10   </th>
+                <td headers="top10 resultados"> 13</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+</main>
+
+<footer>
+        <p>Raúl Ibáñez Cabal</p>
+        <address>
+            <a href="mailto:UO300736@uniovi.es" title="Correo de contacto del autor">UO300736@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>

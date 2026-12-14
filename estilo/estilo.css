@@ -1,0 +1,94 @@
+/***************************************/
+/*            LaVuelta2026             */
+/*           Estilos generales         */
+/***************************************/
+/*    DATOS ESTUDIANTE                 */
+/* --------------------------------------*/
+/*  Nombre y Apellidos:                  */
+/*  Correo electrónico (uniovi):         */
+/*  Grupo de laboratorio:                */
+/***************************************/
+@charset "utf-8";
+
+/* Especificidad: 0,0,1 */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 
+Gama cromática:
+- Color blanco: #FFFFFF (Fondo general)
+- Color negro: #000000 (Textos generales)
+- Color principal: #1B365D (Azul oscuro - Cabecera y pie)
+  o Contraste de 12.5:1 con el color blanco (Cumple nivel AAA)
+  o Contraste de 1.4:1 con el color negro
+- Color secundario: #EFC49A (Títulos y elementos destacados)
+  o Contraste validado para garantizar accesibilidad
+*/
+
+/* Especificidad: 0,1,0 */
+:root {
+    --color-principal: #1B365D;
+    --color-secundario: #EFC49A;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 0,0,1 */
+body {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 0,0,2 */
+header h1{
+    color: var(--color-secundario);
+}
+
+/* Especificidad: 0,0,1 */
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+}
+
+header a, footer a {
+    color: var(--color-secundario);
+    text-decoration: none;
+}
+
+a[aria-current="page"] {
+    font-weight: bold;
+}
+
+/* 1. Selecciona la lista ordenada de las migas usando el combinador adyacente (+) y de hijo (>), 
+      elimina los números y reduce el tamaño de la fuente con em. */
+search + nav[aria-label="migas"] > ol {
+    list-style: none;
+    font-size: 0.9em;
+}
+
+/* 2. Selecciona los elementos de la lista usando el combinador de hijo (>) para mostrarlos en horizontal. */
+search + nav[aria-label="migas"] > ol > li {
+    display: inline;
+}
+
+/* 3. Selecciona el último elemento de la lista (el documento actual) usando :last-child y lo pone en negrita. */
+search + nav[aria-label="migas"] > ol > li:last-child {
+    font-weight: bold;
+}
+
+/*Especificidad: 002*/
+table th {
+    text-align: left;
+}
+
+/*Especificidad: 0,1,1*/
+input[type="search"] {
+    border: none;
+}
+
+/*Especificidad: 0,0,1*/
+mark {
+    background-color: #FFFF00;
+    color: var(--color-negro);
+}
