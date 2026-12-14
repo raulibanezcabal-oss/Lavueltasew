@@ -22,17 +22,17 @@
     </referencias>
 
     <galeria_fotos>
-        <foto>salida.jpg</foto>
-        <foto>mitad.jpg</foto>
-        <foto>meta.jpg</foto>
+        <foto>multimedia/salida.jpg</foto>
+        <foto>multimedia/mitad.jpg</foto>
+        <foto>multimedia/meta.jpg</foto>
     </galeria_fotos>
 
     <galeria_videos>
-        <video>resumen_etapa17.mp4</video>
+        <video>multimedia/resumen_etapa17.mp4</video>
     </galeria_videos>
 
     <galeria_sonidos>
-        <podcast>podcast_etapa17.mp3</podcast>
+        <podcast>multimedia/podcast_etapa17.mp3</podcast>
     </galeria_sonidos>
 
     <coordenadas_salida>

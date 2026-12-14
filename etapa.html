@@ -16,7 +16,9 @@
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon">
 
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="js/menu.js" defer></script>
+    <script src="js/etapa.js"></script>
     <script src="js/buscador.js" defer></script>
 </head>
 
@@ -50,7 +52,9 @@
     </nav>
 
     <main>
-    <h2>Etapa</h2>
+        <h2>Etapa</h2>
+           <label for="archivoXML">Selecciona el archivo xml de la etapa</label>
+           <input type="file" id="archivoXML" accept=".xml" />
     </main>
 
     <footer>
@@ -60,5 +64,6 @@
         </address>
     </footer>
     <!-- Contenido específico de la página de etapa -->
+     <script>const etapa = new Etapa();</script>
 </body>
 </html>
