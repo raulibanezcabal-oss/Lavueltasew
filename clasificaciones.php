@@ -1,3 +1,10 @@
+<?php
+declare(strict_types=1);
+require_once 'php/controladorClasificaciones.php';
+$controlador = new ControladorClasificaciones();
+$contenidoMain = $controlador->obtenerContenidoMain();
+?>
+
 <!DOCTYPE HTML>
 
 <html lang="es">
@@ -30,17 +37,19 @@
             <a href="equipo.html" title="Información sobre los equipos de la competición">Equipo</a>
             <a href="etapa.html" title="Información detallada de las etapas">Etapa</a>
             <a href="meteorologia.html" title="Información meteorológica de la carrera">Meteorología</a>
-            <a href="clasificaciones.html" aria-current="page" title="Clasificaciones generales y por etapas">Clasificaciones</a>
+            <a href="clasificaciones.php" aria-current="page" title="Clasificaciones generales y por etapas">Clasificaciones</a>
             <a href="juegos.html" title="Zona de juegos interactivos de LaVuelta2026">Juegos</a>
             <a href="ayuda.html" title="Página de ayuda y soporte del sitio web">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
-
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"> Admin</a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html" title="Ir a la página principal">Inicio</a></li>
@@ -50,7 +59,7 @@
     </nav>
 
     <main>
-    <h2>Clasificaciones</h2>
+    <?= $contenidoMain ?>
     </main>
     <footer>
         <p>Raúl Ibáñez Cabal</p>

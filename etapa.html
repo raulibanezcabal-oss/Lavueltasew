@@ -11,12 +11,17 @@
     
     <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
 
-    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="" />
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon">
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+          crossorigin=""></script>
     <script src="js/menu.js" defer></script>
     <script src="js/etapa.js"></script>
     <script src="js/buscador.js" defer></script>
@@ -32,17 +37,19 @@
             <a href="equipo.html" title="Información sobre los equipos de la competición">Equipo</a>
             <a href="etapa.html" aria-current="page" title="Información detallada de las etapas">Etapa</a>
             <a href="meteorologia.html" title="Información meteorológica de la carrera">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones generales y por etapas">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones generales y por etapas">Clasificaciones</a>
             <a href="juegos.html" title="Zona de juegos interactivos de LaVuelta2026">Juegos</a>
             <a href="ayuda.html" title="Página de ayuda y soporte del sitio web">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
-
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"> Admin</a>
+    </div>
     <nav aria-label="migas">
         <ol>
             <li><a href="index.html" title="Ir a la página principal">Inicio</a></li>

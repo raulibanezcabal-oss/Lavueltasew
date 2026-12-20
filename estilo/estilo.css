@@ -62,18 +62,18 @@ a[aria-current="page"] {
 
 /* 1. Selecciona la lista ordenada de las migas usando el combinador adyacente (+) y de hijo (>), 
       elimina los números y reduce el tamaño de la fuente con em. */
-search + nav[aria-label="migas"] > ol {
+nav[aria-label="migas"] > ol {
     list-style: none;
     font-size: 0.9em;
 }
 
 /* 2. Selecciona los elementos de la lista usando el combinador de hijo (>) para mostrarlos en horizontal. */
-search + nav[aria-label="migas"] > ol > li {
+nav[aria-label="migas"] > ol > li {
     display: inline;
 }
 
 /* 3. Selecciona el último elemento de la lista (el documento actual) usando :last-child y lo pone en negrita. */
-search + nav[aria-label="migas"] > ol > li:last-child {
+nav[aria-label="migas"] > ol > li:last-child {
     font-weight: bold;
 }
 

@@ -43,7 +43,8 @@ class Etapa {
         this.generarClasificaciones();
         this.generarMultimedia();
         this.generarAltimetria();
-        // Ejercicio 5: aquí irá la creación de CargadorKML, debajo de generarAltimetria()
+        const cargadorKML = new CargadorKML();
+        cargadorKML.leerArchivoKML();
         this.limpiarSelector();
     }
 
@@ -208,5 +209,75 @@ class Etapa {
 
     #mostrarError(mensaje) {
         $("main").append($("<p>").attr("id", "errorArchivo").text(mensaje));
+    }
+}
+
+class CargadorKML {
+
+    #ruta_kml;
+    #xml;
+    #puntos_kml;
+    #salida;
+
+    constructor() {
+        this.#ruta_kml = "xml/etapa.kml";
+        this.#xml = "";
+        this.#puntos_kml = [];
+        this.#salida = null;
+    }
+
+    leerArchivoKML() {
+        fetch(this.#ruta_kml)
+            .then((respuesta) => {
+                if (!respuesta.ok) {
+                    throw new Error("No se pudo leer " + this.#ruta_kml);
+                }
+                return respuesta.text();
+            })
+            .then((texto) => {
+                this.#xml = texto;
+                this.procesarArchivoKML();
+                this.insertarCapaKML();
+            })
+            .catch((error) => {
+                console.error(error);
+                $("main").append($("<p>").text("No se ha podido cargar el mapa de la etapa."));
+            });
+    }
+
+    procesarArchivoKML() {
+        const kml = $($.parseXML(this.#xml));
+        this.#puntos_kml = [];
+        kml.find("Placemark > Point > coordinates").each((i, nodo) => {
+            // En KML el orden es longitud,latitud,altitud; Leaflet usa [latitud, longitud]
+            const [longitud, latitud] = $(nodo).text().trim().split(",").map(parseFloat);
+            this.#puntos_kml.push([latitud, longitud]);
+        });
+        // El primer Placemark del archivo es la salida
+        this.#salida = this.#puntos_kml[0];
+    }
+
+    insertarCapaKML() {
+        const seccion = $("<section>");
+        seccion.append($("<h3>").text("Mapa dinámico"));
+        const contenedor = $("<div>");
+        seccion.append(contenedor);
+        // El div debe estar ya en el DOM antes de crear el mapa
+        $("main").append(seccion);
+
+        // Centrado en la salida; el zoom 9 muestra toda la etapa (unos 45 x 48 km)
+        const mapa = L.map(contenedor.get(0)).setView(this.#salida, 9);
+
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            maxZoom: 19,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }).addTo(mapa);
+
+        L.marker(this.#salida, {
+            title: "Salida de la etapa",
+            alt: "Marcador de la salida de la etapa"
+        }).addTo(mapa);
+
+        L.polyline(this.#puntos_kml, { color: "red", weight: 4 }).addTo(mapa);
     }
 }

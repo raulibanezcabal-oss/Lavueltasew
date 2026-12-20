@@ -43,6 +43,11 @@ main > section:first-of-type:has(> h4) {
     display: block;
 }
 
+/* Especificidad: 0,1,3 */
+main > section:first-of-type:has(> form) {
+    display: block;
+}
+
 /* Especificidad: 0,0,2 */
 section:has(picture) {
     display: flex;
@@ -80,7 +85,7 @@ body {
     grid-template-rows: auto auto auto 1fr auto;
     grid-template-areas:
         "cabecera"
-        "buscador"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
@@ -101,15 +106,21 @@ header > button {
 
 /*Especificidad: 001*/
 search {
-    grid-area: buscador;
-    justify-self: end;
-    padding: 0.3em 0.5em;
-    margin: 0.5em 1em;
     border: 2px solid var(--color-principal);
 }
 
 /*Especificidad: 002*/
-search + nav {
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    justify-self: end;
+    align-items: center;  
+    gap: 0.5em;           
+    margin: 0.5em 1em;     
+}
+
+/*Especificidad: 0,1,1*/
+nav[aria-label="migas"] {
     grid-area: migas;
 }
 
@@ -137,6 +148,13 @@ main > article > img {
     display: block;
     max-width: 100%;
     height: auto;
+    margin: 0 auto;
+}
+
+/* Especificidad: 0,0,3 */
+main > section > div {
+    width: 80%;
+    height: 30em;
     margin: 0 auto;
 }
 
@@ -177,9 +195,9 @@ main > article > img {
         text-align: center;
     }
 
-    /*Especificidad: 002*/
-    search + nav {
-    display: none;
+    /*Especificidad: 001*/
+    header, div:has(search) {
+         flex-direction: column;
     }
 
     /*Especificidad: 001*/
@@ -221,5 +239,10 @@ main > article > img {
     /*Especificidad: 003*/
     article h2 + img {
         width: 100%;
+    }
+
+    /*Especificidad: 003*/
+    main > section > div {
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
     }
 }
