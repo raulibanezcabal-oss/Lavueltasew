@@ -426,9 +426,33 @@ class GestorBaseDatos
 
     /* TODO: Clasificación individual de una etapa concreta */
     private function obtenerClasificacionEtapaIndividual(mysqli $conexion, int $etapa): array
-    {
-        return [];
+{
+    $sentencia = null;
+    try {
+        $sentencia = $conexion->prepare($this->leerScriptSQL("consultarClasificacionEtapa.sql"));
+        $sentencia->bind_param("i", $etapa);
+        $sentencia->execute();
+        $resultado = $sentencia->get_result();
+
+        $clasificacion = [];
+        while ($fila = $resultado->fetch_assoc()) {
+            $clasificacion[] = [
+                'posicion'     => (int) $fila['posicion'],
+                'dorsal'       => (int) $fila['dorsal'],
+                'ciclista'     => $fila['ciclista'],
+                'nacionalidad' => $fila['nacionalidad'],
+                'equipo'       => $fila['equipo'],
+                'tiempo'       => $fila['tiempo']
+            ];
+        }
+        $resultado->free();
+        return $clasificacion;
+    } finally {
+        if ($sentencia !== null) {
+            $sentencia->close();
+        }
     }
+}
 
     /* TODO: Clasificación general individual acumulada hasta $hastaEtapa */
     private function obtenerClasificacionGeneral(mysqli $conexion, int $hastaEtapa): array
